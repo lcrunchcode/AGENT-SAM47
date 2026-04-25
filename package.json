@@ -1,0 +1,26 @@
+{
+    "name": "agent-sam",
+    "version": "1.0.0",
+    "description": "Agent SAM - x402 AI Payment Demo on Circle Arc Testnet",
+    "main": "agent-sim.js",
+    "scripts": {
+        "start": "node agent-sim.js",
+        "server": "node server.js",
+        "check-keys": "node check-keys.js",
+        "verify-keys": "node verify-keys.js",
+        "create-wallet": "node createWallet.js",
+        "balance": "node checkBalance.js",
+        "register": "node autoRegister.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "@circle-fin/developer-controlled-wallets": "^10.3.0",
+        "axios": "^1.7.2",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "uuid": "^9.0.0"
+    }
+}
